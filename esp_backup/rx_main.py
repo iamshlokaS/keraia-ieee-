@@ -75,7 +75,7 @@ wifi = WiFiManager(
     ssid=WIFI.SSID,
     password=WIFI.PASSWORD,
     ip=WIFI.IP,
-    port=WIFI.PORT
+    port=WIFI.PORT,
     oled=oled,
 )
 
